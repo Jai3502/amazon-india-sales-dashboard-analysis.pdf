@@ -116,7 +116,7 @@ Created as part of a **data analytics project** to understand e-commerce trends 
 
 ---
 
-## ⭐ If you found this useful
+##  If you found this useful
 
 Give this repo a ⭐ and share it!
 
